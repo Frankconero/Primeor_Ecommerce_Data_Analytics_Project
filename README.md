@@ -129,6 +129,25 @@ The Primeor Solutions E-Commerce Data Analytics Project demonstrates how data an
 
 Through the integration of Excel, SQL, and Power BI, the project transformed raw transactional data into meaningful business insights and an interactive reporting solution.
 
+## Project Screenshots
+
+### Power BI Dashboard
+
+#### Executive Overview
+![Executive Overview](Screenshots/PowerBI_Executive_Overview.png)
+
+#### Sales Analysis
+![Sales Analysis](Screenshots/PowerBI_Sales_Analysis.png)
+
+#### Product and Customer Insights
+![Product and Customer Insights](Screenshots/PowerBI_Product_Customer_Insights.png)
+
+### Excel Analysis
+![Excel Analysis](Screenshots/Excel_Analysis.png)
+
+### SQL Analysis
+![SQL Analysis](Screenshots/SQL_Analysis.png)
+
 ---
 
 **Project:** Primeor Solutions E-Commerce Data Analytics Internship Project  
