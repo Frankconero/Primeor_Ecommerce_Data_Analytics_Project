@@ -134,19 +134,19 @@ Through the integration of Excel, SQL, and Power BI, the project transformed raw
 ### Power BI Dashboard
 
 #### Executive Overview
-![Executive Overview](Screenshots/PowerBI_Executive_Overview.png)
+![Executive Overview](Screenshots/PowerBI_Executive_Overview.png.png)
 
 #### Sales Analysis
-![Sales Analysis](Screenshots/PowerBI_Sales_Analysis.png)
+![Sales Analysis](Screenshots/PowerBI_Sales_Analysis.png.png)
 
 #### Product and Customer Insights
-![Product and Customer Insights](Screenshots/PowerBI_Product_Customer_Insights.png)
+![Product and Customer Insights](Screenshots/PowerBI_Product_Customer_Insights.png.png)
 
 ### Excel Analysis
-![Excel Analysis](Screenshots/Excel_Analysis.png)
+![Excel Analysis](Screenshots/Excel_Analysis.png.png)
 
 ### SQL Analysis
-![SQL Analysis](Screenshots/SQL_Analysis.png)
+![SQL Analysis](Screenshots/SQL_Analysis.png.png)
 
 ---
 
